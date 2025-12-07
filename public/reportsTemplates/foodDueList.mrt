@@ -1,0 +1,1598 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="1">
+      <_x0032_ Ref="2" type="Stimulsoft.Report.Dictionary.StiJsonDatabase" isKey="true">
+        <Alias>2</Alias>
+        <Key />
+        <Name>2</Name>
+        <PathData>D:\projects\financial-fund-elec\Client\public\reportsTemplates\2.json</PathData>
+      </_x0032_>
+    </Databases>
+    <DataSources isList="true" count="8">
+      <root Ref="3" type="DataTableSource" isKey="true">
+        <Alias>root</Alias>
+        <Columns isList="true" count="19">
+          <value>id,System.Decimal</value>
+          <value>date,System.String</value>
+          <value>state,System.String</value>
+          <value>receive_id,System.String</value>
+          <value>message_sent,System.Decimal</value>
+          <value>type,System.String</value>
+          <value>department_id,System.Decimal</value>
+          <value>reference_number,System.String</value>
+          <value>month,System.String</value>
+          <value>dues,System.String</value>
+          <value>total_text,System.String</value>
+          <value>name,System.String</value>
+          <value>amount,System.String</value>
+          <value>title,System.String</value>
+          <value>tax,System.String</value>
+          <value>net_amount,System.String</value>
+          <value>is_closed,System.Decimal</value>
+          <value>is_list,System.Decimal</value>
+          <value>net_amount_text,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>c71da607c168474c8e7f6ecea34cf076</Key>
+        <Name>root</Name>
+        <NameInSource>2.root</NameInSource>
+      </root>
+      <root_dues Ref="4" type="DataTableSource" isKey="true">
+        <Alias>root_dues</Alias>
+        <Columns isList="true" count="29">
+          <value>id,System.Decimal</value>
+          <value>beneficiary_id,System.Decimal</value>
+          <value>month,System.Decimal</value>
+          <value>feeding_days,System.Decimal</value>
+          <value>dues_list_id,System.Decimal</value>
+          <value>amount,System.String</value>
+          <value>net_amount,System.String</value>
+          <value>tax,System.String</value>
+          <value>added_at,System.String</value>
+          <value>paid_at,System.String</value>
+          <value>pay_id,System.String</value>
+          <value>type,System.String</value>
+          <value>shift_bonus_days,System.String</value>
+          <value>extra_hours,System.String</value>
+          <value>travel_allowance_days_100,System.String</value>
+          <value>travel_allowance_days_50,System.String</value>
+          <value>travel_amount_100,System.String</value>
+          <value>travel_amount_50,System.String</value>
+          <value>housing_amount,System.String</value>
+          <value>petrol_allowance_amount,System.String</value>
+          <value>beneficiary,System.String</value>
+          <value>name,System.String</value>
+          <value>feeding_amount,System.String</value>
+          <value>relationId,System.String</value>
+          <value>dues_list,System.String</value>
+          <value>title,System.String</value>
+          <value>travel_allowance_amount_100,System.Decimal</value>
+          <value>travel_allowance_amount_50,System.Decimal</value>
+          <value>housing_allowance_amount,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>81861372800646458a1bf91b46dccac7</Key>
+        <Name>root_dues</Name>
+        <NameInSource>2.root_dues</NameInSource>
+      </root_dues>
+      <root_dues_beneficiary Ref="5" type="DataTableSource" isKey="true">
+        <Alias>root_dues_beneficiary</Alias>
+        <Columns isList="true" count="5">
+          <value>name,System.String</value>
+          <value>job_title,System.String</value>
+          <value>job_type,System.String</value>
+          <value>job_degree,System.String</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>336545109b8a420188390d9cec38c935</Key>
+        <Name>root_dues_beneficiary</Name>
+        <NameInSource>2.root_dues_beneficiary</NameInSource>
+      </root_dues_beneficiary>
+      <root_dues_beneficiary_job_degree Ref="6" type="DataTableSource" isKey="true">
+        <Alias>root_dues_beneficiary_job_degree</Alias>
+        <Columns isList="true" count="6">
+          <value>id,System.Decimal</value>
+          <value>degree,System.Decimal</value>
+          <value>salary,System.String</value>
+          <value>travel_allowance_amount,System.String</value>
+          <value>housing_allowance_amount,System.String</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>ea52e26b81844423b1f8f72de01b44b1</Key>
+        <Name>root_dues_beneficiary_job_degree</Name>
+        <NameInSource>2.root_dues_beneficiary_job_degree</NameInSource>
+      </root_dues_beneficiary_job_degree>
+      <root_dues_beneficiary_job_title Ref="7" type="DataTableSource" isKey="true">
+        <Alias>root_dues_beneficiary_job_title</Alias>
+        <Columns isList="true" count="7">
+          <value>id,System.Decimal</value>
+          <value>title,System.String</value>
+          <value>feeding_amount,System.String</value>
+          <value>travel_allowance_amount,System.String</value>
+          <value>housing_allowance_amount,System.String</value>
+          <value>petrol_allowance_amount,System.Decimal</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>2d19d78546044e1895683071188ef773</Key>
+        <Name>root_dues_beneficiary_job_title</Name>
+        <NameInSource>2.root_dues_beneficiary_job_title</NameInSource>
+      </root_dues_beneficiary_job_title>
+      <root_dues_beneficiary_job_type Ref="8" type="DataTableSource" isKey="true">
+        <Alias>root_dues_beneficiary_job_type</Alias>
+        <Columns isList="true" count="11">
+          <value>id,System.Decimal</value>
+          <value>name,System.String</value>
+          <value>max_feeding_days,System.Decimal</value>
+          <value>feeding_tax,System.Decimal</value>
+          <value>extra_hours_tax,System.Decimal</value>
+          <value>shift_bonus_tax,System.Decimal</value>
+          <value>travel_allowance_tax,System.Decimal</value>
+          <value>max_shift_bonus_days,System.Decimal</value>
+          <value>max_extra_hours,System.Decimal</value>
+          <value>max_travel_allowance_days,System.Decimal</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>3e1ea4b1fd924bf59cc27297c6043278</Key>
+        <Name>root_dues_beneficiary_job_type</Name>
+        <NameInSource>2.root_dues_beneficiary_job_type</NameInSource>
+      </root_dues_beneficiary_job_type>
+      <root_dues_dues_list_department Ref="9" type="DataTableSource" isKey="true">
+        <Alias>root_dues_dues_list_department</Alias>
+        <Columns isList="true" count="2">
+          <value>name,System.String</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>6c2a602eab5949f7ba1c922cd86a9591</Key>
+        <Name>root_dues_dues_list_department</Name>
+        <NameInSource>2.root_dues_dues_list_department</NameInSource>
+      </root_dues_dues_list_department>
+      <root_dues_dues_list Ref="10" type="DataTableSource" isKey="true">
+        <Alias>root_dues_dues_list</Alias>
+        <Columns isList="true" count="6">
+          <value>id,System.Decimal</value>
+          <value>title,System.String</value>
+          <value>type,System.String</value>
+          <value>department_id,System.Decimal</value>
+          <value>department,System.String</value>
+          <value>relationId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>78577324aece49039d0773af671edb1f</Key>
+        <Name>root_dues_dues_list</Name>
+        <NameInSource>2.root_dues_dues_list</NameInSource>
+      </root_dues_dues_list>
+    </DataSources>
+    <Relations isList="true" count="7">
+      <root Ref="11" type="DataRelation" isKey="true">
+        <Alias>root</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="4" />
+        <Dictionary isRef="1" />
+        <Name>root</Name>
+        <NameInSource>root_dues</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>dues</value>
+        </ParentColumns>
+        <ParentSource isRef="3" />
+      </root>
+      <root_dues Ref="12" type="DataRelation" isKey="true">
+        <Alias>root_dues</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="5" />
+        <Dictionary isRef="1" />
+        <Name>root_dues</Name>
+        <NameInSource>root_dues_beneficiary</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>beneficiary</value>
+        </ParentColumns>
+        <ParentSource isRef="4" />
+      </root_dues>
+      <root_dues_beneficiary Ref="13" type="DataRelation" isKey="true">
+        <Alias>root_dues_beneficiary</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="6" />
+        <Dictionary isRef="1" />
+        <Name>root_dues_beneficiary</Name>
+        <NameInSource>root_dues_beneficiary_job_degree</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>job_degree</value>
+        </ParentColumns>
+        <ParentSource isRef="5" />
+      </root_dues_beneficiary>
+      <root_dues_beneficiary Ref="14" type="DataRelation" isKey="true">
+        <Alias>root_dues_beneficiary</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="7" />
+        <Dictionary isRef="1" />
+        <Name>root_dues_beneficiary</Name>
+        <NameInSource>root_dues_beneficiary_job_title</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>job_title</value>
+        </ParentColumns>
+        <ParentSource isRef="5" />
+      </root_dues_beneficiary>
+      <root_dues_beneficiary Ref="15" type="DataRelation" isKey="true">
+        <Alias>root_dues_beneficiary</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="8" />
+        <Dictionary isRef="1" />
+        <Name>root_dues_beneficiary</Name>
+        <NameInSource>root_dues_beneficiary_job_type</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>job_type</value>
+        </ParentColumns>
+        <ParentSource isRef="5" />
+      </root_dues_beneficiary>
+      <root_dues_dues_list Ref="16" type="DataRelation" isKey="true">
+        <Alias>root_dues_dues_list</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="9" />
+        <Dictionary isRef="1" />
+        <Name>root_dues_dues_list</Name>
+        <NameInSource>root_dues_dues_list_department</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>department</value>
+        </ParentColumns>
+        <ParentSource isRef="10" />
+      </root_dues_dues_list>
+      <root_dues Ref="17" type="DataRelation" isKey="true">
+        <Alias>root_dues</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>relationId</value>
+        </ChildColumns>
+        <ChildSource isRef="10" />
+        <Dictionary isRef="1" />
+        <Name>root_dues</Name>
+        <NameInSource>root_dues_dues_list</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>dues_list</value>
+        </ParentColumns>
+        <ParentSource isRef="4" />
+      </root_dues>
+    </Relations>
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>a3a4a0cce1224b5bb3035ef8ee9aba59</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="18" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="5">
+        <PageHeaderBand1 Ref="19" type="PageHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.4,19,4.79</ClientRectangle>
+          <Components isList="true" count="12">
+            <Image1 Ref="20" type="Image" isKey="true">
+              <AspectRatio>True</AspectRatio>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.68,0.06,3.63,2.21</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <HorAlignment>Center</HorAlignment>
+              <IconColor>68, 114, 196</IconColor>
+              <ImageBytes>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</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image1</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Stretch>True</Stretch>
+              <VertAlignment>Center</VertAlignment>
+            </Image1>
+            <Text1 Ref="21" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12.19,0.03,6.78,3.36</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>الجمهورية اليمنية
+المؤسسة العامة للكهرباء
+منطقة المهرة</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text1>
+            <Text3 Ref="22" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.13,3.88,18.74,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,11,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>غذاءات حسب التوجيهات المرفقة</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+            <Text2 Ref="23" type="Text" isKey="true">
+              <Anchor>Top, Right</Anchor>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.58,0.07,2.21,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <ShiftMode>None</ShiftMode>
+              <Text>رقم الكشف</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text2>
+            <Text7 Ref="24" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.59,0.96,2.2,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>التاريخ</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text7>
+            <Text8 Ref="25" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.23,0.94,3.82,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text8</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>{root.date}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>DataColumn</Type>
+            </Text8>
+            <Text6 Ref="26" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.23,0.07,3.82,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>{root.id}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>DataColumn</Type>
+            </Text6>
+            <Text11 Ref="27" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.3,1.85,2.49,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>رقم الامر الاداري</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text11>
+            <Text12 Ref="28" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.23,1.85,3.8,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>{root.reference_number}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="29" type="DateFormat" isKey="true">
+                <StringFormat>dd/MM/yyyy</StringFormat>
+              </TextFormat>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text12>
+            <Text16 Ref="30" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.3,2.74,2.49,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>الشهر</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text16>
+            <Text17 Ref="31" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.22,2.74,3.83,0.72</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Text>{root.month}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="32" type="DateFormat" isKey="true">
+                <StringFormat>yyyy, MMMM</StringFormat>
+              </TextFormat>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>DataColumn</Type>
+            </Text17>
+            <HorizontalLinePrimitive1 Ref="33" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0.01,3.61,19,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <Conditions isList="true" count="0" />
+              <EndCap Ref="34" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Expressions isList="true" count="0" />
+              <Name>HorizontalLinePrimitive1</Name>
+              <Page isRef="18" />
+              <Parent isRef="19" />
+              <Size>2</Size>
+              <StartCap Ref="35" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </HorizontalLinePrimitive1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>PageHeaderBand1</Name>
+          <Page isRef="18" />
+          <Parent isRef="18" />
+        </PageHeaderBand1>
+        <PageFooterBand1 Ref="36" type="PageFooterBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,27.26,19,0.44</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>PageFooterBand1</Name>
+          <Page isRef="18" />
+          <Parent isRef="18" />
+        </PageFooterBand1>
+        <Text5 Ref="37" type="Text" isKey="true">
+          <Border>None;Black;2;Solid;False;4;Black</Border>
+          <Brush>White</Brush>
+          <ClientRectangle>-0.03,27.35,19,0.29</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Font>Arial,10</Font>
+          <HorAlignment>Center</HorAlignment>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text5</Name>
+          <Page isRef="18" />
+          <Parent isRef="18" />
+          <Text>{PageNumber}/{TotalPageCount}</Text>
+          <TextBrush>Black</TextBrush>
+          <Type>Expression</Type>
+          <VertAlignment>Center</VertAlignment>
+        </Text5>
+        <Table1 Ref="38" type="Stimulsoft.Report.Components.Table.StiTable" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,5.99,19,3.2</ClientRectangle>
+          <ColumnCount>7</ColumnCount>
+          <Components isList="true" count="28">
+            <Table1_Cell1 Ref="39" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>0,0,2.88,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>0</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell1</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>صافي المبلغ</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell1>
+            <Table1_Cell2 Ref="40" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>2.88,0,2.15,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>1</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell2</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>الضريبة</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell2>
+            <Table1_Cell3 Ref="41" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>5.03,0,2.71,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>2</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell3</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>اجمالي المبلغ</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell3>
+            <Table1_Cell4 Ref="42" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>7.74,0,1.89,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>30</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell4</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>المبلغ لكل يوم</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell4>
+            <Table1_Cell5 Ref="43" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>9.63,0,1.45,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>3</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell5</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>عدد الايام</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell5>
+            <Table1_Cell6 Ref="44" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>11.08,0,6.33,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>4</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell6</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>الموظف</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell6>
+            <Table1_Cell7 Ref="45" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>17.41,0,1.59,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>25</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell7</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>رقم المستحق</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell7>
+            <Table1_Cell8 Ref="46" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>0,0.8,2.88,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>5</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell8</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.net_amount}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="47" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell8>
+            <Table1_Cell9 Ref="48" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>2.88,0.8,2.15,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>6</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell9</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.tax}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="49" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell9>
+            <Table1_Cell10 Ref="50" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>5.03,0.8,2.71,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>7</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell10</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.amount}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="51" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell10>
+            <Table1_Cell11 Ref="52" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>7.74,0.8,1.89,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>31</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell11</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.feeding_amount}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="53" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell11>
+            <Table1_Cell12 Ref="54" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>9.63,0.8,1.45,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>8</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell12</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.feeding_days}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell12>
+            <Table1_Cell13 Ref="55" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>11.08,0.8,6.33,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>9</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell13</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{root_dues.name}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell13>
+            <Table1_Cell14 Ref="56" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>17.41,0.8,1.59,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>26</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell14</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{Line}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell14>
+            <Table1_Cell15 Ref="57" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>0,1.6,2.88,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>10</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell15</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{Sum(root_dues.net_amount)}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="58" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>Totals</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell15>
+            <Table1_Cell16 Ref="59" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>2.88,1.6,2.15,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>11</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell16</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{Sum(Table1,root_dues.tax)}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="60" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>Totals</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell16>
+            <Table1_Cell17 Ref="61" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>5.03,1.6,2.71,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>12</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell17</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>{Sum(Table1,root_dues.amount)}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="62" type="NumberFormat" isKey="true">
+                <DecimalDigits>2</DecimalDigits>
+                <GroupSeparator>,</GroupSeparator>
+                <NegativePattern>1</NegativePattern>
+                <UseLocalSetting>False</UseLocalSetting>
+              </TextFormat>
+              <Type>Totals</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell17>
+            <Table1_Cell18 Ref="63" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>7.74,1.6,1.89,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>32</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell18</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>27</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell18>
+            <Table1_Cell19 Ref="64" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>9.63,1.6,1.45,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>13</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell19</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>27</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell19>
+            <Table1_Cell20 Ref="65" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>11.08,1.6,6.33,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>14</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell20</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>27</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell20>
+            <Table1_Cell21 Ref="66" type="TableCell" isKey="true">
+              <Border>All;Black;2;Solid;False;4;Black</Border>
+              <Brush>[79:129:189]</Brush>
+              <ClientRectangle>7.74,1.6,11.26,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <ID>27</ID>
+              <Join>True</Join>
+              <JoinCells isList="true" count="4">
+                <value>32</value>
+                <value>13</value>
+                <value>14</value>
+                <value>27</value>
+              </JoinCells>
+              <JoinHeight>1</JoinHeight>
+              <JoinWidth>4</JoinWidth>
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell21</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>27</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>الاجمالي</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Table1_Cell21>
+            <Table1_Cell22 Ref="67" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>0,2.4,2.88,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>33</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell22</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell22>
+            <Table1_Cell23 Ref="68" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>2.88,2.4,2.15,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>34</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell23</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell23>
+            <Table1_Cell24 Ref="69" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>5.03,2.4,2.71,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>35</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell24</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell24>
+            <Table1_Cell25 Ref="70" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>7.74,2.4,1.89,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>36</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell25</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell25>
+            <Table1_Cell26 Ref="71" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>9.63,2.4,1.45,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>37</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell26</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell26>
+            <Table1_Cell27 Ref="72" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>11.08,2.4,6.33,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Enabled>False</Enabled>
+              <Expressions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <ID>38</ID>
+              <JoinCells isList="true" count="0" />
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell27</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <TextBrush>Black</TextBrush>
+            </Table1_Cell27>
+            <Table1_Cell28 Ref="73" type="TableCell" isKey="true">
+              <Brush>White</Brush>
+              <ClientRectangle>0,2.4,19,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <ID>39</ID>
+              <Join>True</Join>
+              <JoinCells isList="true" count="7">
+                <value>33</value>
+                <value>34</value>
+                <value>35</value>
+                <value>36</value>
+                <value>37</value>
+                <value>38</value>
+                <value>39</value>
+              </JoinCells>
+              <JoinHeight>1</JoinHeight>
+              <JoinWidth>7</JoinWidth>
+              <Margins>0,0,0,0</Margins>
+              <Name>Table1_Cell28</Name>
+              <Page isRef="18" />
+              <Parent isRef="38" />
+              <ParentJoin>39</ParentJoin>
+              <Restrictions>AllowMove, AllowSelect, AllowChange</Restrictions>
+              <Text>وبهذا تصدق صرف مبلغ وقدره:{root.total_text} فقط لاغير</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Bottom</VertAlignment>
+            </Table1_Cell28>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName>root_dues</DataSourceName>
+          <Expressions isList="true" count="0" />
+          <Filters isList="true" count="0" />
+          <FooterRowsCount>2</FooterRowsCount>
+          <HeaderRowsCount>1</HeaderRowsCount>
+          <MinHeight>0.60000000000000009</MinHeight>
+          <Name>Table1</Name>
+          <NumberID>40</NumberID>
+          <Page isRef="18" />
+          <Parent isRef="18" />
+          <RowCount>4</RowCount>
+          <Sort isList="true" count="0" />
+        </Table1>
+        <ReportSummaryBand1 Ref="74" type="ReportSummaryBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,9.99,19,1.42</ClientRectangle>
+          <Components isList="true" count="6">
+            <Text4 Ref="75" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>17.56,0.7,1.14,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>المختص</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+            <Text9 Ref="76" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>13.18,0.67,3.1,0.56</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>رئيس قسم الاستحقاق</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text9>
+            <Text10 Ref="77" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>6.76,0.67,1.94,0.56</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>مدير المراجعة</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text10>
+            <Text13 Ref="78" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>3.67,0.67,1.82,0.56</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>المدير المالي</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text13>
+            <Text14 Ref="79" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>9.97,0.67,1.94,0.56</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>المدير الاداري</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <Text15 Ref="80" type="Text" isKey="true">
+              <Border>None;Black;2;Solid;False;4;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>0.55,0.67,1.85,0.56</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="18" />
+              <Parent isRef="74" />
+              <Text>مدير المنطقة</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>ReportSummaryBand1</Name>
+          <Page isRef="18" />
+          <Parent isRef="18" />
+        </ReportSummaryBand1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Expressions isList="true" count="0" />
+      <Guid>63e33fa351f34a24aefeb188cfbdf1db</Guid>
+      <Margins>1,1,1,1</Margins>
+      <Name>Page1</Name>
+      <PageHeight>29.7</PageHeight>
+      <PageWidth>21</PageWidth>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>10/5/2025 8:25:46 AM</ReportChanged>
+  <ReportCreated>2/18/2025 11:27:23 AM</ReportCreated>
+  <ReportFile>D:\projects\financial-fund-elec\Client\public\reportsTemplates\foodDueList.mrt</ReportFile>
+  <ReportGuid>56a1741fd3f643548628288569011dc3</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2022.1.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

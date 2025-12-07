@@ -1,0 +1,50 @@
+{
+	"id": 36,
+	"name": "dgdfg",
+	"amount": "99000.00",
+	"date": "2025/10/11",
+	"title": "غذاءات لشهر 5 لـ المتابعة",
+	"tax": "14850.00",
+	"net_amount": "84150.00",
+	"is_closed": 0,
+	"is_list": 1,
+	"dues": [
+		{
+			"id": 668,
+			"beneficiary_id": 1028,
+			"month": 5,
+			"feeding_days": 22,
+			"dues_list_id": 206,
+			"amount": "99000.00",
+			"net_amount": "84150.00",
+			"tax": "14850.00",
+			"added_at": "2025-10-11",
+			"paid_at": "2025-10-11T13:09:20.000Z",
+			"pay_id": 36,
+			"type": "غذاءات",
+			"shift_bonus_days": null,
+			"extra_hours": null,
+			"travel_allowance_days_100": null,
+			"travel_allowance_days_50": null,
+			"travel_amount_100": null,
+			"travel_amount_50": null,
+			"housing_amount": null,
+			"petrol_allowance_amount": null,
+			"dues_list": {
+				"id": 206,
+				"title": "غذاءات لشهر 5 لـ المتابعة",
+				"type": "غذاءات",
+				"department_id": "1",
+				"department": {
+					"name": "المتابعة"
+				}
+			},
+			"beneficiary": {
+				"name": "دحرووووووووووج"
+			},
+			"title": "غذاءات لشهر 5 لـ المتابعة",
+			"name": "دحرووووووووووج"
+		}
+	],
+	"net_amount_text": "أربعة وثمانون ألفًا ومائة وخمسون"
+}
