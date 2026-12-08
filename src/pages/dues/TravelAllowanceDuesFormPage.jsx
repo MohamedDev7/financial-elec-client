@@ -25,7 +25,8 @@ import {
 	AutocompleteItem,
 } from "@heroui/react";
 
-import { X, Save, Trash } from "@mynaui/icons-react";
+import { X, Save, Trash, Plus } from "@mynaui/icons-react";
+import BulkAddBeneficiariesModal from "../../components/BulkAddBeneficiariesModal";
 
 import {
 	addDuesList,
@@ -45,6 +46,7 @@ const TravelAllowanceDuesFormPage = () => {
 	const [departmentArr, setDepartmentArr] = useState([]);
 	const [addedEmployees, setAddedEmployees] = useState([]);
 	const [beneficiaries, setBeneficiaries] = useState([]);
+	const [isBulkAddOpen, setIsBulkAddOpen] = useState(false);
 	const [employeesCount, setEmployeesCount] = useState(0);
 	const [amount, setAmount] = useState(0);
 	const [tax, setTax] = useState(0);
@@ -157,6 +159,25 @@ const TravelAllowanceDuesFormPage = () => {
 		const updated = addedEmployees.map((el) => {
 			if (el.id === fieldId) {
 				const match = beneficiaries.find((el) => el.id === +beneficiary_id);
+				if (!match) {
+					return {
+						...el,
+						beneficiary_id: "",
+						amount: 0,
+						days: 0,
+						travel_allowance_days_100: 0,
+						travel_allowance_days_50: 0,
+						tax: 0,
+						net_amount: 0,
+						max_travel_allowance_days: 0,
+						travel_allowance_tax: 0,
+						travel_allowance_amount: 0,
+						housing_allowance_amount: 0,
+						housing_amount: 0,
+						spent_days_100: 0,
+						spent_days_50: 0,
+					};
+				}
 
 				return {
 					...el,
@@ -167,22 +188,17 @@ const TravelAllowanceDuesFormPage = () => {
 					travel_allowance_days_50: 0,
 					tax: 0,
 					net_amount: 0,
-					max_travel_allowance_days: match.job_type.max_travel_allowance_days,
-					travel_allowance_tax: match.job_type.travel_allowance_tax,
-					travel_allowance_amount: match.travel_allowance_amount,
-					housing_allowance_amount: match.housing_allowance_amount,
+					max_travel_allowance_days: match?.job_type?.max_travel_allowance_days || 0,
+					travel_allowance_tax: match?.job_type?.travel_allowance_tax || 0,
+					travel_allowance_amount: match?.travel_allowance_amount || 0,
+					housing_allowance_amount: match?.housing_allowance_amount || 0,
 					housing_amount: 0,
-					spent_days_100: +match.spent_days_100,
-					spent_days_50: +match.spent_days_50,
+					spent_days_100: +match?.spent_days_100 || 0,
+					spent_days_50: +match?.spent_days_50 || 0,
 				};
 			}
 			return el;
 		});
-		// const updatedBeneficiaries = beneficiaries.map((beneficiary) => ({
-		// 	...beneficiary,
-		// 	disabled: beneficiary.id === +beneficiary_id && true,
-		// }));
-		// setBeneficiaries(updatedBeneficiaries);
 		setAddedEmployees(updated);
 	};
 	const employeeDaysChangeHandler = (e, employee) => {
@@ -259,6 +275,33 @@ const TravelAllowanceDuesFormPage = () => {
 			},
 		]);
 		setEmployeesCount((prev) => prev + 1);
+	};
+
+	const handleBulkAdd = (selectedBeneficiaries) => {
+		let currentCount = employeesCount;
+		const newRows = selectedBeneficiaries.map((b) => {
+			currentCount++;
+			return {
+				id: currentCount,
+				amount: 0,
+				days: 0,
+				travel_allowance_days_100: 0,
+				travel_allowance_days_50: 0,
+				tax: 0,
+				net_amount: 0,
+				spent_days_100: +b.spent_days_100 || 0,
+				spent_days_50: +b.spent_days_50 || 0,
+				travel_amount_100: 0,
+				travel_amount_50: 0,
+				housing_amount: 0,
+				travel_allowance_amount: b.travel_allowance_amount || 0,
+				housing_allowance_amount: b.housing_allowance_amount || 0,
+				max_travel_allowance_days: b.job_type?.max_travel_allowance_days || 0,
+				beneficiary_id: `${b.id}`,
+			};
+		});
+		setAddedEmployees((prev) => [...prev, ...newRows]);
+		setEmployeesCount(currentCount);
 	};
 
 	const onSaveHandler = (e) => {
@@ -443,29 +486,35 @@ const TravelAllowanceDuesFormPage = () => {
 												<TableRow key={item.id}>
 													<TableCell>
 														<Autocomplete
-															// key={color}
 															className="max-w-xs"
 															label="اسم"
 															onSelectionChange={(beneficiary_id) => {
 																employeeChangeHandler(beneficiary_id, item.id);
 															}}
 															isClearable={false}
-															value={
-																currentRow?.beneficiary_id === null
-																	? null
-																	: currentRow
+															selectedKey={
+																currentRow?.beneficiary_id
+																	? `${currentRow.beneficiary_id}`
+																	: null
 															}
 														>
 															{beneficiaries
-																.filter((el) =>
-																	departmentArr.includes(`${el.department_id}`)
+																.filter(
+																	(el) =>
+																		departmentArr.length === 0 ||
+																		departmentArr.includes(`${el.department_id}`) ||
+																		`${el.id}` === `${currentRow?.beneficiary_id}`
 																)
 																.map((el) => (
 																	<AutocompleteItem
-																		key={el.id}
+																		key={`${el.id}`}
+																		textValue={el.name}
 																		dir="rtl"
 																		className="text-right"
-																		isDisabled={el.disabled}
+																		isDisabled={
+																			el.disabled &&
+																			`${el.id}` !== `${currentRow?.beneficiary_id}`
+																		}
 																	>
 																		{el.name}
 																	</AutocompleteItem>
@@ -602,14 +651,28 @@ const TravelAllowanceDuesFormPage = () => {
 									</TableBody>
 								</Table>
 
-								<Row>
-									<Button color="primary" onPress={addEmployeeChangeHandler}>
+								<div className="flex justify-start items-center mt-4" dir="rtl">
+									<Button
+										color="primary"
+										onPress={() => setIsBulkAddOpen(true)}
+										isDisabled={!departmentArr || departmentArr.length === 0}
+										startContent={<Plus />}
+									>
 										إضافة
 									</Button>
-								</Row>
+								</div>
 							</CardBody>
 						</Card>
 					) : null}
+
+					<BulkAddBeneficiariesModal
+						isOpen={isBulkAddOpen}
+						onClose={() => setIsBulkAddOpen(false)}
+						beneficiaries={beneficiaries}
+						departmentArr={departmentArr}
+						addedEmployees={addedEmployees}
+						onAdd={handleBulkAdd}
+					/>
 				</div>
 			</form>
 		</div>
